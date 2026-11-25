@@ -14,7 +14,7 @@ var INTRO = [
   "Rooted in jazz and expanded through free improvisation, he works inside familiar forms to expose what they were built to conceal."
 ];
 
-var BIO_MEDIUM = "Gideok Moon is a drummer, improviser and composer from Seoul, based in Bern. Rooted in jazz, he learned swing drumming at Kyung Hee University. He is completing a Master of Music Performance at the HKB in 2027 with Jim Black and a composition minor. He is a founding member of the collective MoIM and worked with improvisers around the Mung Music label, home of his solo debut Alla Prima (2022). He played the 25th Jarasum Jazz Festival with a guitar quartet. In Bern he plays in the quartet EDGE and trio i!i!o. His solo project ieum explores electroacoustic improvisation.";
+var BIO_MEDIUM = "Gideok Moon is a drummer and improviser from Seoul, based in Bern. Rooted in jazz, he learned swing drumming at Kyung Hee University. He is completing a Master of Music Performance at the HKB in 2027 with Jim Black and a composition minor. He is a founding member of the collective MoIM and worked with improvisers around the Mung Music label, home of his solo debut Alla Prima (2022). He played the 25th Jarasum Jazz Festival with a guitar quartet. In Bern he plays in the quartet EDGE and trio i!i!o. His solo project ieum explores electroacoustic improvisation.";
 
 var BIO_LONG = [
   "Originally from Seoul, South Korea, and now based in Bern, Switzerland, he plays solo, combining acoustic drums with electronics, and in the duo Life and Sound, the trio i!i!o and the quartet EDGE.",
