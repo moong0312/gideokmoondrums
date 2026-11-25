@@ -14,12 +14,12 @@ var INTRO = [
   "Rooted in jazz and expanded through free improvisation, he works inside familiar forms to expose what they were built to conceal."
 ];
 
-var BIO_MEDIUM = "Gideok Moon is a drummer and improviser from Seoul, based in Bern, completing a Master of Music Performance at the HKB in 2027. Rooted in jazz and expanded through free improvisation, he is a founding member of MoIM, an improvisation collective formed in Seoul in 2023, and has worked with improvisers around the Mung Music label. He has played at the Jarasum Jazz Festival, and in Bern with the trio i!i!o and the quartet EDGE. His solo project ieum explores electroacoustic improvisation, and his solo debut Alla Prima came out on Mung Music in 2022.";
+var BIO_MEDIUM = "Gideok Moon is a drummer, improviser and composer from Seoul, based in Bern. Rooted in jazz, he learned swing drumming at Kyung Hee University. He is completing a Master of Music Performance at the HKB in 2027 with Jim Black and a composition minor. He is a founding member of the collective MoIM and worked with improvisers around the Mung Music label, home of his solo debut Alla Prima (2022). He played the 25th Jarasum Jazz Festival with a guitar quartet. In Bern he plays in the quartet EDGE and trio i!i!o. His solo project ieum explores electroacoustic improvisation.";
 
 var BIO_LONG = [
-  "Originally from Seoul, South Korea, and now based in Bern, Switzerland, he plays in several formats: solo, combining acoustic drums with electronics; the duo Life and Sound; the trio i!i!o; and the quartet EDGE.",
-  "He completed a Bachelor of Music (Postmodern Music) at Kyung Hee University, where he trained in jazz drumming, and became active in Korea's free improvisation scene as a founding member of MoIM, an improvisation collective formed in Seoul in 2023. He worked closely with saxophonist Sunjae Lee, whose label Mung Music released his solo debut, Alla Prima, in 2022; his playing can also be heard on Mealworm (2025), a live album by his duo Life and Sound. He has performed in concert series and jazz clubs across Korea, and at festivals including the Jarasum Jazz Festival and the Jazz Korea Festival at the Korean Cultural Centre in Germany.",
-  "Since moving to Bern for a Master of Music Performance (Jazz and Contemporary Music) at the Bern University of the Arts HKB, he has been active in the local improvisation scene, performing with i!i!o and EDGE at PROGR, BeJazz and Offy, appearing at the Bern Jazz Festival, and joining the organising team of the HKB Pop-Up Festival in 2026."
+  "Originally from Seoul, South Korea, and now based in Bern, Switzerland, he plays solo, combining acoustic drums with electronics, and in the duo Life and Sound, the trio i!i!o and the quartet EDGE.",
+  "He completed a Bachelor of Music (Postmodern Music) at Kyung Hee University, where he trained in jazz drumming, and became active in Korea's free improvisation scene as a founding member of MoIM, an improvisation collective formed in Seoul in 2023. He worked closely with saxophonist Sunjae Lee, whose label Mung Music released his solo debut, Alla Prima, in 2022. His playing can also be heard on Mealworm (2025), a live album by his duo Life and Sound. He has performed in concert series and jazz clubs across Korea, and at festivals including the Jarasum Jazz Festival and the Jazz Korea Festival at the Korean Cultural Centre in Germany.",
+  "Since moving to Bern for a Master of Music Performance (Jazz and Contemporary Music) at Bern University of the Arts (HKB), he has been active in the local improvisation scene, performing with i!i!o and EDGE at PROGR, BeJazz and Offy, appearing at the Bern Jazz Festival, and joining the organising team of the HKB Pop-up Festival 2026."
 ];
 
 window.SITE = {
@@ -146,7 +146,7 @@ window.SITE = {
       tagline: "Free improvisation trio · Bern, Switzerland",
       members: [
         { name: "Gideok Moon", role: "drums",
-          bio: "Drummer and improviser from Seoul, based in Bern, active in Korea's free improvisation scene. Releases include the solo album Alla Prima (2022, Mung Music) and the duo album Mealworm (2025). Completed a Bachelor of Music (Postmodern Music) at Kyung Hee University; studying for a Master of Music Performance (Jazz and Contemporary Music) at HKB Bern." },
+          bio: "Drummer and improviser from Seoul, based in Bern, active in Korea's free improvisation scene. Releases include the solo album Alla Prima (2022, Mung Music) and the duo album Mealworm (2025). Completed a Bachelor of Music (Postmodern Music) at Kyung Hee University; studying for a Master of Music Performance (Jazz and Contemporary Music) at Bern University of the Arts (HKB)." },
         { name: "Jessie Chen", role: "voice",
           bio: "Vocalist and sound artist currently based in Europe, where she researches and develops her artistic practice. In her work she seeks to move beyond formal boundaries and to discover a wide range of expression through voice and body. In 2024 Jessie moved to Europe to focus on contemporary vocal performance. She completed her master's degree at the Hochschule für Musik Dresden and is currently pursuing an artistic research PhD in music in Bern and Freiburg." },
         { name: "Tobias Rüetschi", role: "no-input mixing board",
@@ -190,7 +190,7 @@ window.SITE = {
         "Nil Flückiger",
         "Mattia Facchini"
       ],
-      text: "A Bern-based quartet working the border between written material and open improvisation. Active across the city's venues and festivals — PROGR, Offy, and the HKB Pop-Up Festival.",
+      text: "A Bern-based quartet working the border between written material and open improvisation. Active across the city's venues and festivals — PROGR, Offy, and the HKB Pop-up Festival 2026.",
       status: "Active — Bern"
     }
   ],
@@ -345,11 +345,11 @@ window.SITE = {
         venue: "Cocoon, Berlin",
         players: "Jung-Jae Kim, Laurie Rothwell, Ju Ray'm, Alper Elmaci, Elia Baioni, Justin Remfrey, Alessandro Rizzato" },
 
-      { date: "2026-05-31", label: "May 31, 2026", project: "EDGE — HKB Pop-Up Festival", work: "edge",
+      { date: "2026-05-31", label: "May 31, 2026", project: "EDGE — HKB Pop-up Festival 2026", work: "edge",
         venue: "PROGR, Bern", home: true,
         players: "Lukas Mohl, Nil Flückiger, Mattia Facchini" },
 
-      { date: "2026-05-30", label: "May 30, 2026", project: "Moon / Milone / Martinez — HKB Pop-Up Festival",
+      { date: "2026-05-30", label: "May 30, 2026", project: "Moon / Milone / Martinez — HKB Pop-up Festival 2026",
         venue: "PROGR, Bern",
         players: "Juliette Milone, Anton Martinez" },
 
