@@ -35,7 +35,9 @@ window.SITE = {
     email: "gideok@gideokmoon.com",
     phone: "+41 77 466 82 20",
     instagram: "https://www.instagram.com/gideok_moon/",
-    youtube: "https://youtube.com/@moonkiduk0312"
+    youtube: "https://youtube.com/@moonkiduk0312",
+    soundcloud: "https://soundcloud.com/zubdm7hopa2g",
+    soundcloudId: "332591666"      // the number the embedded player wants in place of the profile address
   },
 
   /* -- Hero -------------------------------------------------------------- */

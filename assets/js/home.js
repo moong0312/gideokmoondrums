@@ -47,6 +47,23 @@
     /* The three prints drift at different depths under the pointer, so the
        stack reads as layered rather than flat. Mouse only, and not at all for
        anyone who asked for less motion. */
+    /* SoundCloud: the link is live at once; the player is only fetched on a click. */
+    var scBox = $("#scBox"), scLink = $("#scLink");
+    if (scLink) scLink.href = a.soundcloud;
+    if (scBox && a.soundcloudId) {
+      scBox.addEventListener("click", function () {
+        var f = el("iframe", "px__sc-frame");
+        f.src = "https://w.soundcloud.com/player/?url=" +
+          encodeURIComponent("https://api.soundcloud.com/users/" + a.soundcloudId) +
+          "&color=%234f8a5e&auto_play=true&hide_related=true&show_comments=false" +
+          "&show_user=false&show_reposts=false&show_teaser=false&visual=false";
+        f.title = "Gideok Moon on SoundCloud";
+        f.allow = "autoplay; encrypted-media";
+        f.setAttribute("scrolling", "no");
+        scBox.replaceWith(f);
+      }, { once: true });
+    } else if (scBox) { scBox.remove(); }
+
     /* The looping background holds still for anyone who asked for less motion. */
     var bg = document.querySelector(".px__bg");
     if (bg && window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) {

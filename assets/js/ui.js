@@ -219,7 +219,7 @@
   function social(host) {
     if (!host) return;
     var a = S.artist;
-    [["Instagram", a.instagram], ["YouTube", a.youtube]]
+    [["Instagram", a.instagram], ["YouTube", a.youtube], ["SoundCloud", a.soundcloud]]
       .forEach(function (pair) {
         if (!pair[1]) return;
         var li = el("li");
