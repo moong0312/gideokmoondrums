@@ -39,7 +39,7 @@ window.SITE = {
     soundcloud: "https://soundcloud.com/zubdm7hopa2g",
     /* The one track the front page plays. Any track address from the profile works:
        Improvisation I–IV, All in One, Save the Nature. */
-    soundcloudTrack: "https://soundcloud.com/zubdm7hopa2g/improvisation-iv-2026"
+    soundcloudTrack: "https://soundcloud.com/zubdm7hopa2g/improvisation"
   },
 
   /* -- Hero -------------------------------------------------------------- */
