@@ -117,7 +117,8 @@ def build():
     # ---- masthead
     story += [Paragraph('<font name="Helvetica-Bold" size="30">Gideok Moon</font>', style(30, 34)), Spacer(1, 4),
               Paragraph("Drummer and improviser. Bern, Switzerland and Seoul.", style(10, 14, GREY)), Spacer(1, 5),
-              Paragraph(f'{A["email"]} &nbsp;·&nbsp; gideokmoon.com &nbsp;·&nbsp; instagram.com/gideok_moon', style(8.6, 12, GREY))]
+              Paragraph(f'{A["email"]} &nbsp;·&nbsp; gideokmoon.com &nbsp;·&nbsp; instagram.com/gideok_moon', style(8.6, 12, GREY)),
+              Spacer(1, 22)]   # room for the portrait and its credit beside the masthead
 
     # ---- education
     story += [Label("EDUCATION"), rows([
@@ -181,6 +182,15 @@ def build():
 
     def page(c, doc):
         c.saveState()
+        if doc.page == 1:
+            # Portrait at the top right of the masthead, credited under it.
+            pw, ph = 64, 80
+            x, y = W - R - pw, H - 46 - ph
+            c.drawImage(str(ROOT / "assets/img/press/cv-portrait.jpg"), x, y, pw, ph)
+            credit = next((p.get("credit") for p in site["photos"] if p["file"].endswith("gideok-moon-01.jpg")), "")
+            if credit:
+                c.setFont("Helvetica", 5.8); c.setFillColor(GREY)
+                c.drawRightString(W - R, y - 8, f"Photo: {credit}")
         c.setStrokeColor(RULE); c.setLineWidth(.6); c.line(L, 44, W - R, 44)
         c.setFont("Helvetica", 7.2); c.setFillColor(GREY)
         t = c.beginText(L, 32); t.setCharSpace(.4)
