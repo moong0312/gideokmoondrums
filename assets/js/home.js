@@ -47,21 +47,19 @@
     /* The three prints drift at different depths under the pointer, so the
        stack reads as layered rather than flat. Mouse only, and not at all for
        anyone who asked for less motion. */
-    /* SoundCloud: the link is live at once; the player is only fetched on a click. */
+    /* SoundCloud: one track in the compact player, set to load lazily. */
     var scBox = $("#scBox"), scLink = $("#scLink");
     if (scLink) scLink.href = a.soundcloud;
-    if (scBox && a.soundcloudId) {
-      scBox.addEventListener("click", function () {
-        var f = el("iframe", "px__sc-frame");
-        f.src = "https://w.soundcloud.com/player/?url=" +
-          encodeURIComponent("https://api.soundcloud.com/users/" + a.soundcloudId) +
-          "&color=%234f8a5e&auto_play=true&hide_related=true&show_comments=false" +
-          "&show_user=false&show_reposts=false&show_teaser=false&visual=false";
-        f.title = "Gideok Moon on SoundCloud";
-        f.allow = "autoplay; encrypted-media";
-        f.setAttribute("scrolling", "no");
-        scBox.replaceWith(f);
-      }, { once: true });
+    if (scBox && a.soundcloudTrack) {
+      var f = el("iframe", "px__sc-frame");
+      f.src = "https://w.soundcloud.com/player/?url=" + encodeURIComponent(a.soundcloudTrack) +
+        "&color=%234f8a5e&hide_related=true&show_comments=false&show_user=true" +
+        "&show_reposts=false&show_teaser=false&visual=false";
+      f.title = "Gideok Moon on SoundCloud";
+      f.loading = "lazy";
+      f.allow = "autoplay; encrypted-media";
+      f.setAttribute("scrolling", "no");
+      scBox.appendChild(f);
     } else if (scBox) { scBox.remove(); }
 
     /* The looping background holds still for anyone who asked for less motion. */

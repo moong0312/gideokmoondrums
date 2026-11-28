@@ -1171,22 +1171,8 @@ a.date__in:hover{ background:var(--paper-3); padding-left:16px; }
 /* Front page: recordings on SoundCloud, under the dates and projects. */
 .px__sc{ display:grid; gap:22px; padding:0 0 70px; margin-top:-24px; }
 .px__sc-t{ margin:0; font-size:15px; line-height:1.5; color:var(--ink-2); }
-.px__sc-box, .px__sc-frame{ width:100%; height:166px; border:1px solid var(--line); background:var(--paper-2); }
-.px__sc-box{
-  display:flex; align-items:center; gap:16px; padding:0 24px; cursor:pointer;
-  font:inherit; color:var(--ink); text-align:left;
-  transition:background .25s var(--ease), border-color .25s var(--ease);
-}
-.px__sc-box:hover{ background:var(--paper-3); border-color:var(--line-2); }
-.px__sc-play{
-  width:42px; height:42px; border-radius:50%; background:var(--ink); flex:none; position:relative;
-}
-.px__sc-play::after{
-  content:""; position:absolute; left:16px; top:12px;
-  border-left:13px solid var(--paper); border-top:9px solid transparent; border-bottom:9px solid transparent;
-}
-.px__sc-box:hover .px__sc-play{ background:var(--accent); }
-.px__sc-cap{ font-size:10px; letter-spacing:.14em; text-transform:uppercase; font-weight:600; }
+.px__sc-slot{ height:166px; background:var(--paper-2); border:1px solid var(--line); }
+.px__sc-frame{ display:block; width:100%; height:166px; border:0; }
 @media (min-width:860px){
   .px__sc{ grid-template-columns:minmax(0,1fr) minmax(0,1.08fr); gap:56px; margin-top:-8px; align-items:start; }
 }

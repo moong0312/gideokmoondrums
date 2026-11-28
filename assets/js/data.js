@@ -37,7 +37,9 @@ window.SITE = {
     instagram: "https://www.instagram.com/gideok_moon/",
     youtube: "https://youtube.com/@moonkiduk0312",
     soundcloud: "https://soundcloud.com/zubdm7hopa2g",
-    soundcloudId: "332591666"      // the number the embedded player wants in place of the profile address
+    /* The one track the front page plays. Any track address from the profile works:
+       Improvisation I–IV, All in One, Save the Nature. */
+    soundcloudTrack: "https://soundcloud.com/zubdm7hopa2g/improvisation-iv-2026"
   },
 
   /* -- Hero -------------------------------------------------------------- */
