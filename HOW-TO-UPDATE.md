@@ -117,6 +117,7 @@ GitHub 웹: 그 폴더에서 **Add file → Upload files**.
 ## 혼자 하기 어려운 것 (Claude에게)
 
 - **i!i!o PDF 프레스킷** — 스크립트로 만듭니다(`python3 tools/iiio_pdf.py`)
+- **CV PDF** — 공연·앨범을 `data.js`에 추가한 뒤 Claude에게 "CV 새로 만들어줘"(스크립트: `python3 tools/cv_pdf.py`). 공연 목록이 `data.js`에서 자동으로 채워집니다
 - **사진 바꾸기** — 크기·크롭·용량을 맞춰야 해서
 - **디자인·레이아웃 변경**
 

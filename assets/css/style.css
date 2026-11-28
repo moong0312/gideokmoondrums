@@ -1158,3 +1158,12 @@ a.date__in:hover{ background:var(--paper-3); padding-left:16px; }
 
 /* A sub-group under a solo project (ieum › Pure Data). */
 .pj__subrow{ margin-top:34px; padding-top:28px; border-top:1px solid var(--line); }
+
+/* The CV download beside the photographs: a paper-coloured tile in place of a thumbnail. */
+.photo__thumb--doc{
+  display:grid; place-items:center; background:var(--paper-2);
+  font-size:13px; font-weight:600; letter-spacing:.14em; color:var(--ink-2);
+  border:1px solid var(--line-2);
+}
+.photos--cv{ margin-bottom:34px; }
+.grp--next{ margin-top:0; }

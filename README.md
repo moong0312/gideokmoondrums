@@ -236,6 +236,15 @@ Album covers are already in `assets/img/release-*.jpg`.
 Full-resolution originals live in `_originals/`, which is gitignored — regenerate the
 web sizes from there rather than re-compressing what's already in `assets/`.
 
+## The CV
+
+`assets/press/gideok-moon-cv.pdf` is generated: `python3 tools/cv_pdf.py`. Its discography and
+performance list come from `data.js`, so it says what the site says; education, projects and
+curation are written in the script. Performances dated today or later are left out — a CV lists
+what has happened. Rerun it after adding concerts or albums. It sets in Helvetica with IBM Plex
+Sans KR for Hangul and falls back to Arial for the odd character (the č in Kolotoč). It is
+linked from the Press page, beside the photographs.
+
 ## The EPK page
 
 It leads with **Listen & watch** — every project video and every album as a plain
