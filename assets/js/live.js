@@ -41,9 +41,6 @@
     var mid = el("div", "date__mid");
     mid.appendChild(el("p", "date__what", esc(d.project)));
     mid.appendChild(el("p", "date__where", esc(d.venue)));
-    /* One night, two acts: said in its own line, so the title stays the band's
-       name like every other row. */
-    if (d.bill) mid.appendChild(el("p", "date__bill", "Double bill with " + esc(d.bill)));
     if (all && d.players) {
       mid.appendChild(el("p", "date__with", "with " + esc(d.players)));
     }

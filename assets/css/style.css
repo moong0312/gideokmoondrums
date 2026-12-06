@@ -1176,6 +1176,3 @@ a.date__in:hover{ background:var(--paper-3); padding-left:16px; }
 @media (min-width:860px){
   .px__sc{ grid-template-columns:minmax(0,1fr) minmax(0,1.08fr); gap:56px; margin-top:-8px; align-items:start; }
 }
-
-/* A double bill: the other act, in the accent colour so it reads as part of the night. */
-.date__bill{ margin:3px 0 0; font-size:12.5px; line-height:1.5; color:var(--accent); font-weight:500; }
