@@ -336,7 +336,7 @@ window.SITE = {
         players: "Sangbeom Kim, Junpyo Hong, Seongmin Ahn, Seungmin Hong" },
 
       /* Same night as the solo set below — the second half of the evening. */
-      { date: "2026-08-18", label: "Aug 18, 2026", project: "Trio — second set",
+      { date: "2026-08-18", label: "Aug 18, 2026", project: "Trio",
         venue: "Mudaeruk, Seoul",
         players: "Eunyoung Kim, Junpyo Hong",
         video: "https://youtu.be/8r6nQQHQ8D0" },
