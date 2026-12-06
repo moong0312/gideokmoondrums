@@ -24,10 +24,15 @@
     var next = all.filter(function (d) { return d.date >= today; }).slice(0, 4);
     if (!next.length) { next = all.slice(-3).reverse(); $("#nxLabel").textContent = "Recent"; }
     next.forEach(function (d) {
-      var li = el("li"), row = el("div");
+      /* A date with a reservation or event link becomes a link, with the word
+         for it at the right, so the next show is one click from booking. */
+      var go = d.tickets ? ["Tickets", d.tickets] : d.info ? ["Info", d.info] : null;
+      var li = el("li"), row = el(go ? "a" : "div");
+      if (go) { row.href = go[1]; row.target = "_blank"; row.rel = "noopener"; row.className = "nx__link"; }
       row.appendChild(el("span", "nx__d", esc(d.label.replace(/, \d{4}$/, ""))));
       row.appendChild(el("span", "nx__w", esc(d.project)));
       row.appendChild(el("span", "nx__v", esc(d.venue)));
+      if (go) row.appendChild(el("span", "nx__go", go[0] + " ↗"));
       li.appendChild(row); $("#nx").appendChild(li);
     });
 

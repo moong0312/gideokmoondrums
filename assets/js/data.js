@@ -315,6 +315,7 @@ window.SITE = {
 
       { date: "2026-12-23", label: "Dec 23, 2026", project: "i!i!o — Evening with Jena Jang", work: "iio",
         venue: "Dotolim, Seoul",
+        tickets: "https://docs.google.com/forms/d/e/1FAIpQLScKnBNaiFvSpzbhAacPikl6dN8hig7Gpa5RqGrgZrOe-2Fzsg/viewform",
         players: "Tobias Rüetschi, Jessie Chen" },
 
       { date: "2026-11-05", label: "Nov 5, 2026", project: "Grapes of Wrath — Chrut u Rüebe",
