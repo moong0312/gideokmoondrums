@@ -307,11 +307,11 @@ window.SITE = {
         venue: "Absence Space, Tainan",
         players: "Tobias Rüetschi, Jessie Chen" },
 
-      { date: "2026-12-27", label: "Dec 27, 2026", project: "Evening with 산맥 + i!i!o", work: "iio",
+      { date: "2026-12-27", label: "Dec 27, 2026", project: "i!i!o — Evening with 산맥 (Sanmaek)", work: "iio",
         venue: "Mudaeruk, Seoul",
         players: "Tobias Rüetschi, Jessie Chen" },
 
-      { date: "2026-12-23", label: "Dec 23, 2026", project: "Evening with Jena Jang + i!i!o", work: "iio",
+      { date: "2026-12-23", label: "Dec 23, 2026", project: "i!i!o — Evening with Jena Jang", work: "iio",
         venue: "Dotolim, Seoul",
         players: "Tobias Rüetschi, Jessie Chen" },
 
