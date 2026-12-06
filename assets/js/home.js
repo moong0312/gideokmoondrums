@@ -27,7 +27,7 @@
       var li = el("li"), row = el("div");
       row.appendChild(el("span", "nx__d", esc(d.label.replace(/, \d{4}$/, ""))));
       row.appendChild(el("span", "nx__w", esc(d.project)));
-      row.appendChild(el("span", "nx__v", esc(d.venue)));
+      row.appendChild(el("span", "nx__v", esc(d.venue) + (d.bill ? "<br>Double bill with " + esc(d.bill) : "")));
       li.appendChild(row); $("#nx").appendChild(li);
     });
 

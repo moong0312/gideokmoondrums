@@ -67,6 +67,7 @@ GitHub에서 `data.js` → 오른쪽 위 **History** → 깨지기 직전 버전
 | `players` | | 함께한 사람 ("with"는 자동) |
 | `video` | | 영상 링크 → VIDEO ↗ 버튼 |
 | `info` | | 공연장·티켓 링크 → INFO ↗ 버튼 |
+| `bill` | | 같은 날 다른 팀과 함께하는 공연 → "Double bill with …" 한 줄 (예: `bill: "Jena Jang, separate set"`) |
 | `work` | | 프로젝트 페이지에도 띄우려면: `"solo"` `"iio"` `"life-and-sound"` `"edge"` |
 
 공연 취소·변경: 그 블록을 찾아 고치거나, 블록 전체(`{`부터 `},`까지)를 지웁니다.

@@ -277,6 +277,7 @@ window.SITE = {
        date    — sorting only, YYYY-MM-DD. Use the first day of a run.
        label   — what actually gets printed.
        players — who else was on stage. Optional.
+       bill    — another act sharing the night, for a double bill. Optional.
        video   — a URL makes the row a link with a "Video ↗" tag. Optional.
        info    — a second link (festival page, event listing). Optional.
        home    — true puts the date on the front page. Keep it to ~8:
@@ -307,11 +308,13 @@ window.SITE = {
         venue: "Absence Space, Tainan",
         players: "Tobias Rüetschi, Jessie Chen" },
 
-      { date: "2026-12-27", label: "Dec 27, 2026", project: "i!i!o — with 산맥 (opening), led by Sunjae Lee", work: "iio",
+      { date: "2026-12-27", label: "Dec 27, 2026", project: "i!i!o", work: "iio",
+        bill: "산맥 (Sanmaek), opening — led by Sunjae Lee",
         venue: "Mudaeruk, Seoul",
         players: "Tobias Rüetschi, Jessie Chen" },
 
-      { date: "2026-12-23", label: "Dec 23, 2026", project: "i!i!o — with Jena Jang (separate set)", work: "iio",
+      { date: "2026-12-23", label: "Dec 23, 2026", project: "i!i!o", work: "iio",
+        bill: "Jena Jang, separate set",
         venue: "Dotolim, Seoul",
         players: "Tobias Rüetschi, Jessie Chen" },
 
