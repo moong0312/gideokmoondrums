@@ -94,11 +94,13 @@ GitHub 웹: 그 폴더에서 **Add file → Upload files**.
 
 | 바꿀 것 | 고칠 곳 |
 |---|---|
-| 첫 화면 두 문장 = Short 바이오 | `INTRO` |
-| Medium 바이오 (~100단어, 지원서용) | `BIO_MEDIUM` |
-| Long 바이오의 뒤쪽 문단 | `BIO_LONG` |
+| 첫 화면 두 문장 (아티스트 문장) | `INTRO` |
+| Short 바이오 (~50단어) | `BIO_SHORT` |
+| Medium 바이오 (~100단어, 지원서용) — **기준** | `BIO_MEDIUM` |
+| Long 바이오 (3문단) | `BIO_LONG` |
 
-`INTRO`를 고치면 첫 화면·Short·Long 첫 문단이 함께 바뀝니다.
+세 바이오는 Medium을 기준으로 같은 사실·같은 순서로 쓰여 있습니다. 하나에서 사실을 고치면 나머지 둘도 같이 고치세요.
+`INTRO`의 두 번째 문장은 Long 첫 문단에도 들어갑니다.
 
 ### 4. 프로젝트 소개·영상 — `works`
 

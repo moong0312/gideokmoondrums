@@ -4,22 +4,26 @@
    No build step, no dependencies.
 --------------------------------------------------------------------------- */
 
-/* The biography comes in three lengths. Short is INTRO — also the two
-   sentences on the front page — and Long is INTRO plus BIO_LONG. Medium is
-   written on its own: it is the ~100-word bio used in applications, and says
-   who he has worked with by role and scene rather than by listing bands.
-   Edit a piece here and every place that uses it follows. */
+/* The biography comes in three lengths, all built on Medium: Short is its
+   spine in three sentences, Long tells the same story in the same order with
+   room for the details. Keep the three in step: a fact changed in one is
+   changed in all. Medium is the ~100-word bio used in applications.
+
+   INTRO is not one of the three. It is the artistic statement at the top of
+   the front page, and opens the Long bio's first paragraph. */
 var INTRO = [
   "Gideok Moon is a drummer who explores the space between acoustic and electronic sound, the familiar and the unfamiliar, certainty and uncertainty.",
   "Rooted in jazz and expanded through free improvisation, he works inside familiar forms to expose what they were built to conceal."
 ];
 
+var BIO_SHORT = "Gideok Moon is a drummer and improviser from Seoul, based in Bern. Rooted in jazz, he is completing a Master of Music Performance at the HKB with Jim Black. He plays in the quartet EDGE and the trio i!i!o, and his solo project ieum explores electroacoustic improvisation.";
+
 var BIO_MEDIUM = "Gideok Moon is a drummer and improviser from Seoul, based in Bern. Rooted in jazz, he learned swing drumming at Kyung Hee University. He is completing a Master of Music Performance at the HKB in 2027 with Jim Black and a composition minor. He is a founding member of the collective MoIM and worked with improvisers around the Mung Music label, home of his solo debut Alla Prima (2022). He played the 25th Jarasum Jazz Festival with a guitar quartet. In Bern he plays in the quartet EDGE and trio i!i!o. His solo project ieum explores electroacoustic improvisation.";
 
 var BIO_LONG = [
-  "Originally from Seoul, South Korea, and now based in Bern, Switzerland, he plays solo, combining acoustic drums with electronics, and in the duo Life and Sound, the trio i!i!o and the quartet EDGE.",
-  "He completed a Bachelor of Music (Postmodern Music) at Kyung Hee University, where he trained in jazz drumming, and became active in Korea's free improvisation scene as a founding member of MoIM, an improvisation collective formed in Seoul in 2023. He worked closely with saxophonist Sunjae Lee, whose label Mung Music released his solo debut, Alla Prima, in 2022. His playing can also be heard on Mealworm (2025), a live album by his duo Life and Sound. He has performed in concert series and jazz clubs across Korea, and at festivals including the Jarasum Jazz Festival and the Jazz Korea Festival at the Korean Cultural Centre in Germany.",
-  "Since moving to Bern for a Master of Music Performance (Jazz and Contemporary Music) at Bern University of the Arts (HKB), he has been active in the local improvisation scene, performing with i!i!o and EDGE at PROGR, BeJazz and Offy, appearing at the Bern Jazz Festival, and joining the organising team of the HKB Pop-up Festival 2026."
+  "Gideok Moon is a drummer and improviser from Seoul, based in Bern. " + INTRO[1],
+  "In Seoul he learned swing drumming at Kyung Hee University, graduating with a Bachelor of Music (Postmodern Music) in 2022, and took part in improvisation workshops with cellist Okkyung Lee in 2024. He is a founding member of MoIM, an improvisation collective formed in Seoul in 2023, and worked with improvisers around the Mung Music label, home of his solo debut Alla Prima (2022). With saxophonist Sangbeom Kim he plays in the duo Life and Sound, whose live album Mealworm came out in 2025. He played the 25th Jarasum Jazz Festival with a guitar quartet, and the Jazz Korea Festival at the Korean Cultural Centre in Germany.",
+  "He is completing a Master of Music Performance (Jazz and Contemporary Music) at Bern University of the Arts (HKB) in 2027, with Jim Black and a composition minor. In Bern he plays in the quartet EDGE and the trio i!i!o, at venues including PROGR, BeJazz and Offy, and was on the organising team of the HKB Pop-up Festival 2026. His solo project ieum explores electroacoustic improvisation."
 ];
 
 window.SITE = {
@@ -495,9 +499,9 @@ window.SITE = {
 
   /* -- Press materials --------------------------------------------------- */
   bios: [
-    { id: "short",  label: "Short",  text: INTRO.join("\n\n") },
+    { id: "short",  label: "Short",  text: BIO_SHORT },
     { id: "medium", label: "Medium", text: BIO_MEDIUM },
-    { id: "long",   label: "Long",   text: [INTRO.join(" ")].concat(BIO_LONG).join("\n\n") }
+    { id: "long",   label: "Long",   text: BIO_LONG.join("\n\n") }
   ],
 
   /* Drop the original files into assets/img/press/ using these filenames. */
