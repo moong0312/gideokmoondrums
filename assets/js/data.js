@@ -279,6 +279,7 @@ window.SITE = {
        players — who else was on stage. Optional.
        video   — a URL makes the row a link with a "Video ↗" tag. Optional.
        info    — a second link (festival page, event listing). Optional.
+       tickets — a reservation or ticket link → a "Tickets ↗" button. Optional.
        home    — true puts the date on the front page. Keep it to ~8:
                  the three most recent, three that have video, and the
                  marquee festivals — so the section shows current activity,
@@ -309,6 +310,7 @@ window.SITE = {
 
       { date: "2026-12-27", label: "Dec 27, 2026", project: "i!i!o — Evening with 산맥 (Sanmaek)", work: "iio",
         venue: "Mudaeruk, Seoul",
+        tickets: "https://forms.gle/62t1EPVDhgzdfMZN9",
         players: "Tobias Rüetschi, Jessie Chen" },
 
       { date: "2026-12-23", label: "Dec 23, 2026", project: "i!i!o — Evening with Jena Jang", work: "iio",

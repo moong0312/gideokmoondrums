@@ -50,6 +50,7 @@
       var tags = el("span", "date__tags");
       if (d.video) tags.appendChild(ext(el("a", "date__tag date__tag--vid", "Video ↗"), d.video));
       if (d.info)  tags.appendChild(ext(el("a", "date__tag", "Info ↗"), d.info));
+      if (d.tickets) tags.appendChild(ext(el("a", "date__tag date__tag--vid", "Tickets ↗"), d.tickets));
       if (tags.childNodes.length) box.appendChild(tags);
     } else if (d.video) {
       box.appendChild(el("span", "date__vid", "Video ↗"));
