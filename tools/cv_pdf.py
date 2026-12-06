@@ -125,7 +125,7 @@ def build():
         [P("2025 – 2027", GREYS), P("Master of Music Performance (Jazz and Contemporary Music), Bern University of the Arts (HKB). "
                                     "Main teacher Jim Black. Composition minor.")],
         [P("2022", GREYS), P("Bachelor of Music (Postmodern Music), Kyung Hee University, Seoul.")],
-        [P("", GREYS), P("Mentorship with cellist Okkyung Lee.")],
+        [P("", GREYS), P("Improvisation workshops with cellist Okkyung Lee, Seoul.")],
     ], COL)]
 
     # ---- ensembles
