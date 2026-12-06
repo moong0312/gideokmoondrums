@@ -21,7 +21,7 @@
        block never sits there with nothing in it. */
     var today = new Date().toISOString().slice(0, 10);
     var all = S.live.dates.slice().sort(function (x, y) { return x.date < y.date ? -1 : 1; });
-    var next = all.filter(function (d) { return d.date >= today; }).slice(0, 4);
+    var next = all.filter(function (d) { return d.date >= today; }).slice(0, 2);
     if (!next.length) { next = all.slice(-3).reverse(); $("#nxLabel").textContent = "Recent"; }
     next.forEach(function (d) {
       /* A date with a reservation or event link becomes a link, with the word
