@@ -4,10 +4,12 @@
    No build step, no dependencies.
 --------------------------------------------------------------------------- */
 
-/* The biography comes in three lengths, all built on Medium: Short is its
-   spine in three sentences, Long tells the same story in the same order with
-   room for the details. Keep the three in step: a fact changed in one is
-   changed in all. Medium is the ~100-word bio used in applications.
+/* The biography comes in three lengths, one story in the order working
+   musicians' bios use: who and where, then the sound, then what he plays now
+   (solo, bands), then where he comes from (Seoul, records, festivals), and
+   training last, in one line. Short stops after the current projects, Long
+   adds venues, partners and dates. Keep the three in step: a fact changed in
+   one is changed in all. Medium is the ~100-word bio used in applications.
 
    INTRO is not one of the three. It is the artistic statement at the top of
    the front page, and opens the Long bio's first paragraph. */
@@ -16,14 +18,14 @@ var INTRO = [
   "Rooted in jazz and expanded through free improvisation, he works inside familiar forms to expose what they were built to conceal."
 ];
 
-var BIO_SHORT = "Gideok Moon is a drummer and improviser from Seoul, based in Bern. He studied jazz at Kyung Hee University and is completing a Master of Music Performance at the HKB. He plays in the quartet EDGE and the trio i!i!o, and his solo project ieum explores electroacoustic improvisation.";
+var BIO_SHORT = "Gideok Moon is a drummer and improviser from Korea, based in Bern. Rooted in jazz and expanded through free improvisation, he moves between acoustic and electronic sound. He plays in his solo project ieum, the trio i!i!o and the quartet EDGE, and released his solo debut Alla Prima in 2022.";
 
-var BIO_MEDIUM = "Gideok Moon is a drummer and improviser from Seoul, based in Bern. He studied jazz at Kyung Hee University and is completing a Master of Music Performance at the HKB in 2027. He is a founding member of the Seoul improvisation collective MoIM and worked with improvisers around the Mung Music label, home of his solo debut Alla Prima (2022). He played the 25th Jarasum Jazz Festival with a guitar quartet. In Bern he plays in the quartet EDGE and the trio i!i!o. His solo project ieum explores electroacoustic improvisation.";
+var BIO_MEDIUM = "Gideok Moon is a drummer and improviser from Korea, based in Bern. Rooted in jazz and expanded through free improvisation, he moves between acoustic and electronic sound. His solo project ieum explores electroacoustic improvisation, and in Bern he plays in the trio i!i!o and the quartet EDGE. In Seoul he is a founding member of the collective MoIM and worked with improvisers around the Mung Music label, home of his debut Alla Prima (2022). He has played the Jarasum Jazz Festival. He studied jazz at Kyung Hee University and is completing a Master of Music Performance at the HKB.";
 
 var BIO_LONG = [
-  "Gideok Moon is a drummer and improviser from Seoul, based in Bern. " + INTRO[1],
-  "He studied jazz at Kyung Hee University in Seoul, graduating with a Bachelor of Music (Postmodern Music) in 2022. He is a founding member of MoIM, an improvisation collective formed in Seoul in 2023, and worked with improvisers around the Mung Music label, home of his solo debut Alla Prima (2022). With saxophonist Sangbeom Kim he plays in the duo Life and Sound, whose live album Mealworm came out in 2025. He played the 25th Jarasum Jazz Festival with a guitar quartet, and the Jazz Korea Festival at the Korean Cultural Centre in Germany.",
-  "He is completing a Master of Music Performance (Jazz and Contemporary Music) at Bern University of the Arts (HKB) in 2027. In Bern he plays in the quartet EDGE and the trio i!i!o, at venues including PROGR, BeJazz and Offy, and was on the organising team of the HKB Pop-up Festival 2026. His solo project ieum explores electroacoustic improvisation."
+  "Gideok Moon is a drummer and improviser from Korea, based in Bern. Rooted in jazz and expanded through free improvisation, he moves between acoustic and electronic sound, and works inside familiar forms to expose what they were built to conceal.",
+  "His solo project ieum explores electroacoustic improvisation. In Bern he plays in the trio i!i!o and the quartet EDGE, at venues including PROGR, BeJazz and Offy, and was on the organising team of the Pop-up Festival 2026 at Bern University of the Arts (HKB). With saxophonist Sangbeom Kim he plays in the duo Life and Sound, whose live album Mealworm came out in 2025.",
+  "In Seoul he is a founding member of MoIM, an improvisation collective formed in 2023, and worked with improvisers around the Mung Music label, home of his solo debut Alla Prima (2022). He played the 25th Jarasum Jazz Festival with a guitar quartet, and the Jazz Korea Festival at the Korean Cultural Centre in Germany. He studied jazz at Kyung Hee University and is completing a Master of Music Performance (Jazz and Contemporary Music) at the HKB."
 ];
 
 window.SITE = {
@@ -154,7 +156,7 @@ window.SITE = {
       tagline: "Free improvisation trio · Bern, Switzerland",
       members: [
         { name: "Gideok Moon", role: "drums",
-          bio: "Drummer and improviser from Seoul, based in Bern, active in Korea's free improvisation scene. Releases include the solo album Alla Prima (2022, Mung Music) and the duo album Mealworm (2025). Completed a Bachelor of Music (Postmodern Music) at Kyung Hee University; studying for a Master of Music Performance (Jazz and Contemporary Music) at Bern University of the Arts (HKB)." },
+          bio: "Drummer and improviser from Korea, based in Bern, active in Korea's free improvisation scene. Releases include the solo album Alla Prima (2022, Mung Music) and the duo album Mealworm (2025). Completed a Bachelor of Music (Postmodern Music) at Kyung Hee University; studying for a Master of Music Performance (Jazz and Contemporary Music) at Bern University of the Arts (HKB)." },
         { name: "Jessie Chen", role: "voice",
           bio: "Vocalist and sound artist currently based in Europe, where she researches and develops her artistic practice. In her work she seeks to move beyond formal boundaries and to discover a wide range of expression through voice and body. In 2024 Jessie moved to Europe to focus on contemporary vocal performance. She completed her master's degree at the Hochschule für Musik Dresden and is currently pursuing an artistic research PhD in music in Bern and Freiburg." },
         { name: "Tobias Rüetschi", role: "no-input mixing board",
