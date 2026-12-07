@@ -116,16 +116,23 @@ def build():
 
     # ---- masthead
     story += [Paragraph('<font name="Helvetica-Bold" size="30">Gideok Moon</font>', style(30, 34)), Spacer(1, 4),
-              Paragraph("Drummer and improviser. Bern, Switzerland and Seoul.", style(10, 14, GREY)), Spacer(1, 5),
+              Paragraph("Drummer and improviser from Korea, based in Bern.", style(10, 14, GREY)), Spacer(1, 5),
               Paragraph(f'{A["email"]} &nbsp;·&nbsp; gideokmoon.com &nbsp;·&nbsp; instagram.com/gideok_moon', style(8.6, 12, GREY)),
               Spacer(1, 22)]   # room for the portrait and its credit beside the masthead
+
+    # ---- profile: the Short bio from data.js, word for word, so the CV and
+    # the site never describe him differently. Its first sentence repeats the
+    # masthead, so it starts at the second.
+    short = next(b["text"] for b in site["bios"] if b["id"] == "short")
+    short = short.split(". ", 1)[1] if short.startswith("Gideok Moon is ") else short
+    story += [Label("PROFILE"), Paragraph(rich(short), style(9.2, 13.4)), Spacer(1, 2)]
 
     # ---- education
     story += [Label("EDUCATION"), rows([
         [P("2025 – 2027", GREYS), P("Master of Music Performance (Jazz and Contemporary Music), Bern University of the Arts (HKB). "
                                     "Main teacher Jim Black. Composition minor.")],
-        [P("2022", GREYS), P("Bachelor of Music (Postmodern Music), Kyung Hee University, Seoul.")],
         [P("2024", GREYS), P("Improvisation workshops with cellist Okkyung Lee, Seoul.")],
+        [P("2022", GREYS), P("Bachelor of Music (Postmodern Music), Kyung Hee University, Seoul.")],
     ], COL)]
 
     # ---- ensembles
