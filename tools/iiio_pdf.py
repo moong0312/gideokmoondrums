@@ -66,7 +66,7 @@ DE = dict(
          "präsentiert und in unterschiedlichen Formen dokumentiert zu werden.",
     members=[
         ("Gideok Moon", "Schlagzeug",
-         "Schlagzeuger und Improvisator aus Seoul, lebt in Bern und ist in der koreanischen "
+         "Schlagzeuger, Improvisator und Komponist aus Korea, lebt in Bern und ist in der koreanischen "
          "Free-Improvisationsszene aktiv. Zu seinen Veröffentlichungen zählen das Soloalbum „Alla Prima“ "
          "(2022, Mung Music) und das Duo-Album „Mealworm“ (2025). Absolvierte einen Bachelor of Music "
          "(Postmoderne Musik) an der Kyung Hee University; studiert derzeit für einen Master of Music Performance (Jazz und zeitgenössische Musik) an der HKB Bern."),
@@ -106,7 +106,7 @@ KO = dict(
          "기록할 가치가 있다고 생각합니다.",
     members=[
         ("Gideok Moon", "드럼",
-         "서울 출신의 드러머이자 즉흥연주자. 베른을 기반으로 활동하며 한국 자유즉흥 씬에서도 활동하고 있다. "
+         "한국 출신의 드러머, 즉흥연주자, 작곡가. 베른을 기반으로 활동하며 한국 자유즉흥 씬에서도 활동하고 있다. "
          "솔로 앨범 《Alla\u00a0Prima》(2022, Mung Music)와 듀오 앨범 《Mealworm》(2025)을 발표했다. "
          "경희대학교에서 음악학사(포스트모던음악)를 마쳤고, 현재 베른예술대학교(HKB)에서 음악 퍼포먼스 "
          "석사(재즈·현대음악) 과정을 밟고 있다."),

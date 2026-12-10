@@ -116,7 +116,7 @@ def build():
 
     # ---- masthead
     story += [Paragraph('<font name="Helvetica-Bold" size="30">Gideok Moon</font>', style(30, 34)), Spacer(1, 4),
-              Paragraph("Drummer and improviser from Korea, based in Bern.", style(10, 14, GREY)), Spacer(1, 5),
+              Paragraph("Drummer, improviser and composer from Korea, based in Bern.", style(10, 14, GREY)), Spacer(1, 5),
               Paragraph(f'{A["email"]} &nbsp;·&nbsp; gideokmoon.com &nbsp;·&nbsp; instagram.com/gideok_moon', style(8.6, 12, GREY)),
               Spacer(1, 22)]   # room for the portrait and its credit beside the masthead
 
