@@ -34,7 +34,7 @@ window.SITE = {
   artist: {
     name: "Gideok Moon",
     roles: "Drummer · Improviser · Composer",
-    base: "Bern — Seoul",
+    base: "Bern · Seoul",
     /* Printed on the page, so both are public and scrapers will find them. That
        is the trade for letting a promoter write or call without a form in the
        way; swapping back to a form is what hides them again. */
