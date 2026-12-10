@@ -191,7 +191,7 @@
       var b = el("blockquote", "quote rv");
       b.appendChild(el("p", "quote__t", "“" + esc(q.quote) + "”"));
       b.appendChild(el("p", "quote__by",
-        esc(q.source) + (q.detail ? " <span>— " + esc(q.detail) + "</span>" : "")));
+        esc(q.source) + (q.detail ? " <span>, " + esc(q.detail) + "</span>" : "")));
       host.appendChild(b);
     });
   }

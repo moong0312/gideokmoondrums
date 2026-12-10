@@ -45,7 +45,7 @@
       var li = el("li"), link = el("a");
       link.href = w.page;
       link.appendChild(el("span", "pl__n", esc(w.name) + (w.nameSub ? " <small>" + esc(w.nameSub) + "</small>" : "")));
-      link.appendChild(el("span", "pl__k", esc(w.kind) + " →"));
+      link.appendChild(el("span", "pl__k", esc(w.kind)));
       li.appendChild(link); $("#pl").appendChild(li);
     });
 

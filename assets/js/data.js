@@ -85,7 +85,7 @@ window.SITE = {
       subs: [
         { title: "Pure Data", videoId: "aT-ix8pIMXw" }
       ],
-      lineup: ["Gideok Moon — drums, Pure Data, resonance speaker"],
+      lineup: ["Gideok Moon, drums, Pure Data, resonance speaker"],
       about: [],
       text: "In Korean, ieum (이음) can mean both \"different sounds\" and \"connection\". For improviser Gideok Moon, moving forward means relentlessly pursuing connection with the unfamiliar. ieum is an ongoing project exploring electroacoustic improvisation, bringing electronic sound built in Pure Data together with the acoustic drums.",
 
@@ -112,7 +112,7 @@ window.SITE = {
       name: "Alla Prima",
       kind: "Solo album",
       videoId: "6Bdca3_gqm4",   /* Maybe Tomorrow — official video */
-      lineup: ["Gideok Moon — drums"],
+      lineup: ["Gideok Moon, drums"],
       text: "Gideok Moon's first solo album, improvised and recorded to cassette in the summer of 2022. It takes its name from alla prima, the painting technique of finishing a canvas in a single session with no sketch underneath.",
       about: [
         "In The Unbearable Lightness of Being, Milan Kundera describes a life as a draft with no finished work, a sketch for nothing. He read it the other way round: if no finished version is coming, then every choice and every gesture is already the painting.",
@@ -137,9 +137,9 @@ window.SITE = {
         "We understand this practice as something between composition and improvisation. It is also a form of artistic research into alternative forms of embodied mastery. We work with its unpredictability and develop ways of responding to it together instead of trying to fully control our instruments."
       ],
       lineup: [
-        "Gideok Moon — drums",
-        "Tobias Rüetschi — no-input mixing board",
-        "Jessie Chen — voice"
+        "Gideok Moon, drums",
+        "Tobias Rüetschi, no-input mixing board",
+        "Jessie Chen, voice"
       ],
       text: "We met during our independent studies at HKB. We work with free improvisation. In our music, we experiment with the negotiation of control through improvisation. For that, we make heavy use of feedback-based instruments. Our trio combines voice, drums and a No-Input Mixing Board (NIMB). A NIMB is created by using any audio mixing board in an unconventional way: its outputs are connected back into its inputs. This creates feedback and a wide range of sounds. The sounds can be influenced through the controls of the mixer, but their effect changes continuously. This means the NIMB produces a nonlinear and unpredictable sound environment.",
 
@@ -181,8 +181,8 @@ window.SITE = {
       videoId: "5WSILESP-bE",
       about: [],
       lineup: [
-        "Gideok Moon — drums",
-        "Sangbeom Kim — saxophone"
+        "Gideok Moon, drums",
+        "Sangbeom Kim, saxophone"
       ],
       text: "A duo re-identifying the trivial and overlooked moments of daily life, moving across textures from subtone to chaos. The live album Mealworm (2025) captures the unfiltered dialogue of their shared presence."
     },
@@ -195,13 +195,13 @@ window.SITE = {
       videoId: "",
       about: [],
       lineup: [
-        "Gideok Moon — drums",
+        "Gideok Moon, drums",
         "Lukas Mohl",
         "Nil Flückiger",
         "Mattia Facchini"
       ],
-      text: "A Bern-based quartet working the border between written material and open improvisation. Active across the city's venues and festivals — PROGR, Offy, and the HKB Pop-up Festival 2026.",
-      status: "Active — Bern"
+      text: "A Bern-based quartet working the border between written material and open improvisation. It plays PROGR, Offy and the HKB Pop-up Festival 2026.",
+      status: "Active in Bern"
     }
   ],
 
@@ -252,7 +252,7 @@ window.SITE = {
       credited: "Seongmin Ahn",
       role: "sideman",
       label: "",
-      note: "Best Domestic Jazz Albums of 2023 — Yeo In-kyung",
+      note: "Best Domestic Jazz Albums of 2023, Yeo In-kyung",
       image: "assets/img/release-the-lake.jpg",
       link: "https://album.link/s/4EZNQM0bwPb2ZSSAjMxk0f"
     },
