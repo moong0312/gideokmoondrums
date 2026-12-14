@@ -86,8 +86,15 @@ window.SITE = {
         { title: "Pure Data", videoId: "aT-ix8pIMXw" }
       ],
       lineup: ["Gideok Moon, drums, Pure Data, resonance speaker"],
-      about: [],
-      text: "In Korean, ieum (이음) can mean both \"different sounds\" and \"connection\". For improviser Gideok Moon, moving forward means relentlessly pursuing connection with the unfamiliar. ieum is an ongoing project exploring electroacoustic improvisation, bringing electronic sound built in Pure Data together with the acoustic drums.",
+      /* From the ieum dossier (2026-12). What is built is said as built: the
+         Mudaeruk set used a resonance speaker on the drumhead, and transducers
+         inside the shells are the work in progress. */
+      about: [
+        "He writes the patches from the ground up in Pure Data, an open-source environment anyone can open, change and share. He avoids commercial presets and closed devices because he wants to understand every step of the signal path, so that the tools stay out of the way when he plays.",
+        "The sound does not go to a mixer or a PA. It goes into a speaker on the drumhead, so the wood and skin act as its membrane and filter its overtones. Stick pressure, muting and tuning change the electronic sound as he plays, and the drum's vibration comes back into his hands.",
+        "On stage there are no drum microphones, no PA, no subwoofer and no projection. What the audience hears comes from the kit itself. He first played ieum this way at Mudaeruk in Seoul in August 2026, with a resonance speaker on the drum, and is now building transducers into the shells."
+      ],
+      text: "ieum (이음) is Korean for \"connection\", and can also be read as \"different sounds\". The project joins an acoustic drum kit to electronic sound that Gideok Moon builds himself in Pure Data, and plays it through the drums instead of a PA.",
 
       /* Not shown on the site. The longer account, kept here with the project for
          proposals and applications (the application-format skill reads this
