@@ -25,7 +25,7 @@ var BIO_MEDIUM = "Gideok Moon is a drummer, improviser and composer from Korea, 
 var BIO_LONG = [
   "Gideok Moon is a drummer, improviser and composer from Korea, based in Bern. Rooted in jazz and expanded through free improvisation, he moves between acoustic and electronic sound, and works inside familiar forms to expose what they were built to conceal.",
   "His solo project ieum explores electroacoustic improvisation. In Bern he plays in the trio i!i!o and the quartet EDGE, at venues including PROGR, BeJazz and Offy, and was on the organising team of the Pop-up Festival 2026 at Bern University of the Arts (HKB). With saxophonist Sangbeom Kim he plays in the duo Life and Sound, whose live album Mealworm came out in 2025.",
-  "In Seoul he is a founding member of MoIM, an improvisation collective formed in 2023, and worked with improvisers around the Mung Music label, home of his solo debut Alla Prima (2022). He played the 25th Jarasum Jazz Festival with a guitar quartet, and the Jazz Korea Festival at the Korean Cultural Centre in Germany. He studied jazz at Kyung Hee University and is completing a Master of Music Performance (Jazz and Contemporary Music) at the HKB."
+  "In Seoul he is a founding member of MoIM, an improvisation collective formed in 2023, and worked with improvisers around the Mung Music label, home of his solo debut Alla Prima (2022). He played the 20th Jarasum Jazz Festival with a guitar quartet, and the Jazz Korea Festival at the Korean Cultural Centre in Germany. He studied jazz at Kyung Hee University and is completing a Master of Music Performance (Jazz and Contemporary Music) at the HKB."
 ];
 
 window.SITE = {
