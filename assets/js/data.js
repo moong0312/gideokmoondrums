@@ -311,6 +311,7 @@ window.SITE = {
 
       { date: "2027-01-24", label: "Jan 24, 2027", project: "i!i!o", work: "iio",
         venue: "ONO, Bern",
+        tickets: "https://www.onobern.ch/events/iio/",
         players: "Tobias Rüetschi, Jessie Chen" },
 
       { date: "2027-01-07", label: "Jan 7, 2027", project: "i!i!o", work: "iio",
