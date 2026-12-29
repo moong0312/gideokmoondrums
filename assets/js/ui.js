@@ -258,7 +258,7 @@
        means a banner with no @sm twin simply falls through to the full one. */
     var narrow = window.matchMedia && window.matchMedia("(max-width:760px)").matches;
     var sources = [];
-    if (b.image && narrow) sources.push(b.image.replace(/\.jpg$/i, "@sm.jpg"));
+    if (b.image && narrow) sources.push(b.image.replace(/\.(jpg|webp)$/i, "@sm.$1"));
     sources.push(b.image);
     setBg(img, sources.concat(ytThumb(b.videoId)));
     host.appendChild(img);

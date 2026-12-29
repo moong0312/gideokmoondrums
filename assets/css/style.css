@@ -35,8 +35,8 @@
   /* Root-absolute: a url() inside a custom property is resolved against the
      stylesheet that declares it, so a relative path breaks the moment the value
      is set from anywhere else. */
-  --bg:       url("/assets/img/bg/sunset.jpg");     /* fallback; body[data-bg] wins */
-  --bg-sm:    url("/assets/img/bg/sunset@sm.jpg");
+  --bg:       url("/assets/img/bg/sunset.webp");     /* fallback; body[data-bg] wins */
+  --bg-sm:    url("/assets/img/bg/sunset@sm.webp");
   --bg-veil:  rgba(247,245,239,.40);
   --bg-tone:  saturate(.82) brightness(1.02);
 
@@ -108,14 +108,14 @@ body::after{ background:var(--bg-veil); }
 /* One photograph per page. A promoter who follows a project link lands
    somewhere that looks like its own place, so the nav is not the only thing
    saying which page this is. All of them are Gideok's own. */
-body[data-bg="sunset"]{ --bg:url("/assets/img/bg/sunset.jpg"); --bg-sm:url("/assets/img/bg/sunset@sm.jpg"); }
-body[data-bg="dusk"]{ --bg:url("/assets/img/bg/dusk.jpg"); --bg-sm:url("/assets/img/bg/dusk@sm.jpg"); }
-body[data-bg="concrete"]{ --bg:url("/assets/img/bg/concrete.jpg"); --bg-sm:url("/assets/img/bg/concrete@sm.jpg"); }
-body[data-bg="forest"]{ --bg:url("/assets/img/bg/forest.jpg"); --bg-sm:url("/assets/img/bg/forest@sm.jpg"); }
-body[data-bg="brick"]{ --bg:url("/assets/img/bg/brick.jpg"); --bg-sm:url("/assets/img/bg/brick@sm.jpg"); }
-body[data-bg="lake"]{ --bg:url("/assets/img/bg/lake.jpg"); --bg-sm:url("/assets/img/bg/lake@sm.jpg"); }
-body[data-bg="poplars"]{ --bg:url("/assets/img/bg/poplars.jpg"); --bg-sm:url("/assets/img/bg/poplars@sm.jpg"); }
-body[data-bg="valley"]{ --bg:url("/assets/img/bg/valley.jpg"); --bg-sm:url("/assets/img/bg/valley@sm.jpg"); }
+body[data-bg="sunset"]{ --bg:url("/assets/img/bg/sunset.webp"); --bg-sm:url("/assets/img/bg/sunset@sm.webp"); }
+body[data-bg="dusk"]{ --bg:url("/assets/img/bg/dusk.webp"); --bg-sm:url("/assets/img/bg/dusk@sm.webp"); }
+body[data-bg="concrete"]{ --bg:url("/assets/img/bg/concrete.webp"); --bg-sm:url("/assets/img/bg/concrete@sm.webp"); }
+body[data-bg="forest"]{ --bg:url("/assets/img/bg/forest.webp"); --bg-sm:url("/assets/img/bg/forest@sm.webp"); }
+body[data-bg="brick"]{ --bg:url("/assets/img/bg/brick.webp"); --bg-sm:url("/assets/img/bg/brick@sm.webp"); }
+body[data-bg="lake"]{ --bg:url("/assets/img/bg/lake.webp"); --bg-sm:url("/assets/img/bg/lake@sm.webp"); }
+body[data-bg="poplars"]{ --bg:url("/assets/img/bg/poplars.webp"); --bg-sm:url("/assets/img/bg/poplars@sm.webp"); }
+body[data-bg="valley"]{ --bg:url("/assets/img/bg/valley.webp"); --bg-sm:url("/assets/img/bg/valley@sm.webp"); }
 
 @media (max-width:760px){
   /* The card covers the viewport on a phone, so the large file would be paid

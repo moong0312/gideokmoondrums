@@ -546,13 +546,13 @@ window.SITE = {
   /* `label` is not printed on the picture any more — it is the accessible name,
      what a screen reader reads where everyone else sees the photograph. */
   banners: {
-    "solo.html":           { image: "assets/img/head/solo.jpg",            label: "Sticks down, snare" },
-    "iio.html":            { image: "assets/img/head/iio.jpg",             label: "i!i!o — the trio, photo by Juliette Milone", credit: "Juliette Milone" },
-    "life-and-sound.html": { image: "assets/img/head/life-and-sound.jpg",  label: "Life and Sound" },
-    "projects.html":       { image: "assets/img/head/projects.jpg",        label: "Instruments, laid out" },
-    "albums.html":         { image: "assets/img/head/albums.jpg",          label: "The kit, set up" },
-    "performances.html":   { image: "assets/img/head/performances.jpg",    label: "Mid-set" },
-    "epk.html":            { image: "assets/img/head/epk.jpg",             label: "Sticks" }
+    "solo.html":           { image: "assets/img/head/solo.webp",            label: "Sticks down, snare" },
+    "iio.html":            { image: "assets/img/head/iio.webp",             label: "i!i!o — the trio, photo by Juliette Milone", credit: "Juliette Milone" },
+    "life-and-sound.html": { image: "assets/img/head/life-and-sound.webp",  label: "Life and Sound" },
+    "projects.html":       { image: "assets/img/head/projects.webp",        label: "Instruments, laid out" },
+    "albums.html":         { image: "assets/img/head/albums.webp",          label: "The kit, set up" },
+    "performances.html":   { image: "assets/img/head/performances.webp",    label: "Mid-set" },
+    "epk.html":            { image: "assets/img/head/epk.webp",             label: "Sticks" }
   },
 
   /* -- Booking ----------------------------------------------------------- */

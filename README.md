@@ -222,7 +222,7 @@ missing and the layout falls back to a dark gradient rather than breaking.
 
 | Put the file at | Shows up as | Status |
 | --- | --- | --- |
-| `assets/img/press/gideok-moon-03.jpg` | front-page photograph | in |
+| `assets/img/home/portrait.webp` | front-page photograph (small copy of `press/gideok-moon-03.jpg`) | in |
 | `assets/img/press/gideok-moon-01.jpg` … `-04.jpg` | press downloads on the EPK page | in |
 
 The `image` on each entry in `works` is no longer drawn anywhere — project pages

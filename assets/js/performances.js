@@ -48,10 +48,39 @@
       (vidOnly ? " with video" : ", " + span);
   }
 
+  /* The upcoming dates again as schema.org events, for search engines. Built
+     from the same data, so a new date needs nothing extra. */
+  var COUNTRY = { Bern: "CH", Seoul: "KR", Taipei: "TW", Tainan: "TW", Berlin: "DE" };
+  function eventData() {
+    var list = window.liveSplit(dates).next.map(function (d) {
+      var at = d.venue.split(", "), city = at[at.length - 1];
+      var address = { "@type": "PostalAddress", addressLocality: city };
+      if (COUNTRY[city]) address.addressCountry = COUNTRY[city];
+      var ev = {
+        "@context": "https://schema.org", "@type": "MusicEvent",
+        name: d.project, startDate: d.date,
+        eventStatus: "https://schema.org/EventScheduled",
+        eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+        location: { "@type": "Place", name: at[0], address: address },
+        performer: [S.artist.name].concat(d.players ? d.players.split(", ") : [])
+          .map(function (n) { return { "@type": "Person", name: n }; }),
+        url: d.tickets || d.info || "https://gideokmoon.com/performances.html"
+      };
+      if (d.tickets) ev.offers = { "@type": "Offer", url: d.tickets };
+      return ev;
+    });
+    if (!list.length) return;
+    var s = document.createElement("script");
+    s.type = "application/ld+json";
+    s.textContent = JSON.stringify(list);
+    document.head.appendChild(s);
+  }
+
   /* Through the shared boot so this page gets the same nav state and footer
      contact as every other one. */
   window.GM.boot(function () {
     render();
+    eventData();
     $("#venues").textContent = S.live.venues;
 
     var btn = $("#vidOnly");
