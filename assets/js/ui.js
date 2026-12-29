@@ -90,9 +90,8 @@
   /* ------------------------------------------------------------------ live -- */
   function dates(host, list, mode) {
     if (!host) return 0;
-    window.liveByYear(list).forEach(function (grp) {
-      grp[1].forEach(function (d) { host.appendChild(window.liveRow(d, mode || "all")); });
-    });
+    var s = window.liveSplit(list);
+    s.next.concat(s.past).forEach(function (d) { host.appendChild(window.liveRow(d, mode || "all")); });
     return list.length;
   }
 

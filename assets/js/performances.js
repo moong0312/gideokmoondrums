@@ -21,7 +21,11 @@
     var host = $("#years");
     host.innerHTML = "";
 
-    window.liveByYear(list).forEach(function (grp) {
+    var split = window.liveSplit(list);
+    var groups = window.liveByYear(split.past);
+    if (split.next.length) groups.unshift(["Upcoming", split.next]);
+
+    groups.forEach(function (grp) {
       var wrap = document.createElement("section");
       wrap.className = "yr";
 
@@ -31,7 +35,7 @@
       wrap.appendChild(h);
 
       var ul = document.createElement("ul");
-      ul.className = "dates dates--all";
+      ul.className = "dates dates--all" + (grp[1] === split.next ? " dates--next" : "");
       grp[1].forEach(function (d) { ul.appendChild(window.liveRow(d, "all")); });
       wrap.appendChild(ul);
 

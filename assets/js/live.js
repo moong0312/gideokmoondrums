@@ -22,6 +22,18 @@
     return a;
   }
 
+  /* Upcoming soonest first, then the past newest first. */
+  window.liveSplit = function (dates) {
+    var today = new Date().toISOString().slice(0, 10);
+    var asc = dates.slice().sort(function (a, b) {
+      return a.date < b.date ? -1 : a.date > b.date ? 1 : 0;
+    });
+    return {
+      next: asc.filter(function (d) { return d.date >= today; }),
+      past: asc.filter(function (d) { return d.date < today; }).reverse()
+    };
+  };
+
   /* mode "home": the whole row is one link to the video, no personnel.
      mode "all":  a plain row with personnel and separate Video / Info tags,
                   because a row can carry both and anchors can't nest. */
@@ -60,13 +72,10 @@
     return li;
   };
 
-  /* Newest first, then split into [year, dates] pairs in that same order. */
+  /* Splits into [year, dates] pairs, keeping the order given. */
   window.liveByYear = function (dates) {
-    var sorted = dates.slice().sort(function (a, b) {
-      return a.date < b.date ? 1 : a.date > b.date ? -1 : 0;
-    });
     var groups = [], seen = {};
-    sorted.forEach(function (d) {
+    dates.forEach(function (d) {
       var y = String(d.date).slice(0, 4);
       if (!seen[y]) { seen[y] = []; groups.push([y, seen[y]]); }
       seen[y].push(d);

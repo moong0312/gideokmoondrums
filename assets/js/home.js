@@ -58,7 +58,7 @@
     if (scBox && a.soundcloudTrack) {
       var f = el("iframe", "px__sc-frame");
       f.src = "https://w.soundcloud.com/player/?url=" + encodeURIComponent(a.soundcloudTrack) +
-        "&color=%234f8a5e&hide_related=true&show_comments=false&show_user=true" +
+        "&color=%23397048&hide_related=true&show_comments=false&show_user=true" +
         "&show_reposts=false&show_teaser=false&visual=false";
       f.title = "Gideok Moon on SoundCloud";
       f.loading = "lazy";
