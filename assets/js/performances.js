@@ -42,23 +42,6 @@
     $("#count").textContent =
       list.length + (list.length === 1 ? " date" : " dates") +
       (vidOnly ? " with video" : ", " + span);
-
-    reveal();
-  }
-
-  /* Rows fade in as they arrive; re-run after every re-render. */
-  function reveal() {
-    var items = document.querySelectorAll(".rv:not(.is-in)");
-    if (!("IntersectionObserver" in window)) {
-      [].forEach.call(items, function (n) { n.classList.add("is-in"); });
-      return;
-    }
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (en.isIntersecting) { en.target.classList.add("is-in"); io.unobserve(en.target); }
-      });
-    }, { rootMargin: "0px 0px -6% 0px", threshold: 0.05 });
-    [].forEach.call(items, function (n) { io.observe(n); });
   }
 
   /* Through the shared boot so this page gets the same nav state and footer

@@ -14,8 +14,8 @@
    INTRO is not one of the three. It is the artistic statement at the top of
    the front page, and opens the Long bio's first paragraph. */
 var INTRO = [
-  "Gideok Moon is a drummer who explores the space between acoustic and electronic sound, the familiar and the unfamiliar, certainty and uncertainty.",
-  "Rooted in jazz and expanded through free improvisation, he works inside familiar forms to expose what they were built to conceal."
+  "Gideok Moon is a drummer who works between acoustic and electronic sound. He builds electronics in Pure Data and plays them through the drums.",
+  "He comes from jazz and free improvisation, and works inside familiar forms to find what they usually hide."
 ];
 
 var BIO_SHORT = "Gideok Moon is a drummer, improviser and composer from Korea, based in Bern. Rooted in jazz and expanded through free improvisation, he moves between acoustic and electronic sound. He plays in his solo project ieum, the trio i!i!o and the quartet EDGE, and released his solo debut Alla Prima in 2022.";
@@ -23,7 +23,7 @@ var BIO_SHORT = "Gideok Moon is a drummer, improviser and composer from Korea, b
 var BIO_MEDIUM = "Gideok Moon is a drummer, improviser and composer from Korea, based in Bern. Rooted in jazz and expanded through free improvisation, he moves between acoustic and electronic sound. His solo project ieum explores electroacoustic improvisation, and in Bern he plays in the trio i!i!o and the quartet EDGE. In Seoul he is a founding member of the collective MoIM and worked with improvisers around the Mung Music label, home of his debut Alla Prima (2022). He has played the Jarasum Jazz Festival. He studied jazz at Kyung Hee University and is completing a Master of Music Performance at the HKB.";
 
 var BIO_LONG = [
-  "Gideok Moon is a drummer, improviser and composer from Korea, based in Bern. Rooted in jazz and expanded through free improvisation, he moves between acoustic and electronic sound, and works inside familiar forms to expose what they were built to conceal.",
+  "Gideok Moon is a drummer, improviser and composer from Korea, based in Bern. Rooted in jazz and expanded through free improvisation, he moves between acoustic and electronic sound, and works inside familiar forms to find what they usually hide.",
   "His solo project ieum explores electroacoustic improvisation. In Bern he plays in the trio i!i!o and the quartet EDGE, at venues including PROGR, BeJazz and Offy, and was on the organising team of the Pop-up Festival 2026 at Bern University of the Arts (HKB). With saxophonist Sangbeom Kim he plays in the duo Life and Sound, whose live album Mealworm came out in 2025.",
   "In Seoul he is a founding member of MoIM, an improvisation collective formed in 2023, and worked with improvisers around the Mung Music label, home of his solo debut Alla Prima (2022). He played the 20th Jarasum Jazz Festival with a guitar quartet, and the Jazz Korea Festival at the Korean Cultural Centre in Germany. He studied jazz at Kyung Hee University and is completing a Master of Music Performance (Jazz and Contemporary Music) at the HKB."
 ];
@@ -91,8 +91,8 @@ window.SITE = {
          inside the shells are the work in progress. */
       about: [
         "He writes the patches from the ground up in Pure Data, an open-source environment anyone can open, change and share. He avoids commercial presets and closed devices because he wants to understand every step of the signal path, so that the tools stay out of the way when he plays.",
-        "The sound does not go to a mixer or a PA. It goes into a speaker on the drumhead, so the wood and skin act as its membrane and filter its overtones. Stick pressure, muting and tuning change the electronic sound as he plays, and the drum's vibration comes back into his hands.",
-        "On stage there are no drum microphones, no PA, no subwoofer and no projection. What the audience hears comes from the kit itself. He first played ieum this way at Mudaeruk in Seoul in August 2026, with a resonance speaker on the drum, and is now building transducers into the shells."
+        "The sound goes into a speaker on the drumhead, so the wood and skin act as its membrane and filter its overtones. Stick pressure, muting and tuning change the electronic sound as he plays, and the drum's vibration comes back into his hands.",
+        "There are no drum microphones on stage. What the audience hears comes from the kit itself. He first played ieum this way at Mudaeruk in Seoul in August 2026, with a resonance speaker on the drum, and is now building transducers into the shells."
       ],
       text: "ieum (이음) is Korean for \"connection\", and can also be read as \"different sounds\". The project joins an acoustic drum kit to electronic sound that Gideok Moon builds himself in Pure Data, and plays it through the drums instead of a PA.",
 
@@ -129,8 +129,7 @@ window.SITE = {
         "Released September 8, 2022 · Mung Music",
         "Recorded by Sunjae Lee on a Tascam 424 at Stellive, summer 2022",
         "Mixing, mastering and artwork by Sunjae Lee"
-      ],
-      status: "First solo album · 2022"
+      ]
     },
     {
       id: "iio",
@@ -191,7 +190,7 @@ window.SITE = {
         "Gideok Moon, drums",
         "Sangbeom Kim, saxophone"
       ],
-      text: "A duo re-identifying the trivial and overlooked moments of daily life, moving across textures from subtone to chaos. The live album Mealworm (2025) captures the unfiltered dialogue of their shared presence."
+      text: "Life and Sound is the duo of drummer Gideok Moon and saxophonist Sangbeom Kim. They improvise on small, overlooked moments of daily life. Their live album Mealworm came out in 2025."
     },
     {
       id: "edge",
@@ -207,8 +206,7 @@ window.SITE = {
         "Nil Flückiger",
         "Mattia Facchini"
       ],
-      text: "A Bern-based quartet working the border between written material and open improvisation. It plays PROGR, Offy and the HKB Pop-up Festival 2026.",
-      status: "Active in Bern"
+      text: "A Bern-based quartet that plays both written material and open improvisation. In 2026 it played at Offy and at the HKB Pop-up Festival at PROGR."
     }
   ],
 

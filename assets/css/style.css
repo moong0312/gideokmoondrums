@@ -873,18 +873,7 @@ a.date__in:hover{ background:var(--paper-3); padding-left:16px; }
   .foot__in{ display:flex; align-items:center; justify-content:space-between; }
 }
 
-/* --- reveal --------------------------------------------------------------- */
-
-.rv{ opacity:0; transform:translateY(14px); transition:opacity .7s var(--ease), transform .7s var(--ease); }
-
-/* --- motion ---------------------------------------------------------------
-   Siblings that come into view together arrive one after another instead of
-   as a block. Capped at six: past that the last card waits on the first. */
-.rv:nth-child(2){ transition-delay:.07s; }
-.rv:nth-child(3){ transition-delay:.14s; }
-.rv:nth-child(4){ transition-delay:.21s; }
-.rv:nth-child(5){ transition-delay:.28s; }
-.rv:nth-child(n+6){ transition-delay:.35s; }
+/* --- motion --------------------------------------------------------------- */
 
 /* The opening: nav, then the photograph, then the title. The picture settles
    out of a slight scale rather than appearing at rest — the one gesture on
@@ -914,10 +903,8 @@ a.date__in:hover{ background:var(--paper-3); padding-left:16px; }
 }
 .nav__links a:hover::after,
 .nav__links a.is-here::after{ transform:scaleX(1); }
-.rv.is-in{ opacity:1; transform:none; }
 @media (prefers-reduced-motion: reduce){
   html{ scroll-behavior:auto; }
-  .rv{ opacity:1; transform:none; }
   *{ animation-duration:.001ms !important; transition-duration:.001ms !important; }
 }
 

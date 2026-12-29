@@ -51,7 +51,7 @@
      it. They used to be one link, with the hearing split off into a separate
      block above that repeated the first album. Both live on the cover now. */
   function releaseCard(r) {
-    var card = el("div", "release rv");
+    var card = el("div", "release");
 
     var art = el("div", "release__art");
     var a = el("a", "release__link");
@@ -111,7 +111,7 @@
   function bios(host) {
     if (!host) return;
     S.bios.forEach(function (b) {
-      var card = el("div", "bio rv");
+      var card = el("div", "bio");
       var top = el("div", "bio__top");
       /* Counted, not written down — the labels drifted from the text the first
          time a sentence was cut out of it. */
@@ -188,10 +188,10 @@
   function quotes(host) {
     if (!host) return;
     S.press.forEach(function (q) {
-      var b = el("blockquote", "quote rv");
+      var b = el("blockquote", "quote");
       b.appendChild(el("p", "quote__t", "“" + esc(q.quote) + "”"));
       b.appendChild(el("p", "quote__by",
-        esc(q.source) + (q.detail ? " <span>, " + esc(q.detail) + "</span>" : "")));
+        esc(q.source) + (q.detail ? "<span>, " + esc(q.detail) + "</span>" : "")));
       host.appendChild(b);
     });
   }
@@ -237,20 +237,6 @@
     var onScroll = function () { nav.classList.toggle("is-stuck", window.scrollY > 40); };
     window.addEventListener("scroll", onScroll, { passive: true });
     onScroll();
-  }
-
-  function wireReveal() {
-    var items = document.querySelectorAll(".rv");
-    if (!("IntersectionObserver" in window)) {
-      items.forEach(function (n) { n.classList.add("is-in"); });
-      return;
-    }
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (en.isIntersecting) { en.target.classList.add("is-in"); io.unobserve(en.target); }
-      });
-    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.06 });
-    items.forEach(function (n) { io.observe(n); });
   }
 
   /* The letterbox photograph under the nav. Every page opens on a picture
@@ -313,7 +299,6 @@
       banner();
       fn();
       wireNav();
-      wireReveal();
       markNav();
       footer();
     };
@@ -326,6 +311,6 @@
     S: S, $: $, el: el, esc: esc, ytThumb: ytThumb, setBg: setBg,
     releaseCard: releaseCard, dates: dates, bios: bios, photos: photos,
     quotes: quotes, contact: contact, social: social,
-    wireNav: wireNav, wireReveal: wireReveal, year: year, boot: boot
+    wireNav: wireNav, year: year, boot: boot
   };
 })();

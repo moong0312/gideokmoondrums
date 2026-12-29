@@ -27,7 +27,7 @@
                   because a row can carry both and anchors can't nest. */
   window.liveRow = function (d, mode) {
     var all = mode === "all";
-    var li  = el("li", "date rv");
+    var li  = el("li", "date");
     var box = (!all && d.video) ? ext(el("a", "date__in"), d.video) : el("div", "date__in");
 
     /* A date still to come says so: on a press page the next shows are what a

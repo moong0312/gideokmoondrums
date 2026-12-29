@@ -38,7 +38,7 @@
   }
 
   function block(w) {
-    var b = el("article", "pj rv");
+    var b = el("article", "pj");
     b.id = "p-" + w.id;
 
     if (!headIsPage) {
